@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:48:38.095Z",
+  "generatedAt": "2026-12-13T14:43:15.607Z",
   "ok": true,
   "failedSources": [],
   "sources": {
@@ -7,32 +7,68 @@
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-12T15:48:31.270Z",
+      "fetchedAt": "2026-12-13T14:43:09.252Z",
       "data": {
-        "total": 9084,
-        "activeDays": 310,
-        "daysInWindow": 376
+        "total": 9077,
+        "activeDays": 305,
+        "daysInWindow": 370
       }
     },
     "authored": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-12T15:48:34.040Z",
+      "fetchedAt": "2026-12-13T14:43:11.323Z",
       "data": {
         "name": "Nischay B K",
         "joined": "2024-03-20T07:19:22Z",
-        "prsAllTime": 2946,
-        "prsMerged": 2821,
-        "prsThisYear": 2946
+        "prsAllTime": 2952,
+        "prsMerged": 2825,
+        "prsThisYear": 2952
       }
     },
     "ships": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-12T15:48:34.705Z",
+      "fetchedAt": "2026-12-13T14:43:11.784Z",
       "data": [
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-13T14:03:37Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-13T13:50:17Z",
+          "type": "feat",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-13T10:45:30Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-13T10:22:23Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
         {
           "number": null,
           "title": null,
@@ -356,42 +392,6 @@
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-11T05:07:24Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-11T04:32:55Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-10T21:11:53Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-10T21:05:18Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
         }
       ]
     },
@@ -399,24 +399,24 @@
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-12T15:48:35.429Z",
+      "fetchedAt": "2026-12-13T14:43:12.258Z",
       "data": {
-        "nodes": 146160,
-        "edges": 1412926,
-        "communities": 166,
+        "nodes": 148459,
+        "edges": 1439246,
+        "communities": 164,
         "godNodes": 20,
-        "builtAt": "2026-12-12T14:38:31.473Z"
+        "builtAt": "2026-12-13T13:30:44.463Z"
       }
     },
     "shipped30d": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-12T15:48:37.727Z",
+      "fetchedAt": "2026-12-13T14:43:15.170Z",
       "data": {
         "merged": 50,
-        "taskLinked": 50,
-        "costUsd": 694.7523146000001
+        "taskLinked": 46,
+        "costUsd": 694.9794346000001
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:59:29.027Z",
+  "generatedAt": "2026-12-17T07:31:12.251Z",
   "ok": true,
   "failedSources": [],
   "sources": {
@@ -7,37 +7,64 @@
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-14T15:59:22.182Z",
+      "fetchedAt": "2026-12-17T07:31:05.496Z",
       "data": {
-        "total": 9135,
-        "activeDays": 306,
-        "daysInWindow": 371
+        "total": 9380,
+        "activeDays": 309,
+        "daysInWindow": 374
       }
     },
     "authored": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-14T15:59:24.362Z",
+      "fetchedAt": "2026-12-17T07:31:07.969Z",
       "data": {
         "name": "Nischay B K",
         "joined": "2024-03-20T07:19:22Z",
-        "prsAllTime": 2980,
-        "prsMerged": 2855,
-        "prsThisYear": 2980
+        "prsAllTime": 3104,
+        "prsMerged": 2971,
+        "prsThisYear": 3104
       }
     },
     "ships": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-14T15:59:25.136Z",
+      "fetchedAt": "2026-12-17T07:31:08.297Z",
       "data": [
         {
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T14:07:51Z",
+          "mergedAt": "2026-12-17T06:50:14Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-17T06:50:10Z",
+          "type": "perf",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-17T06:19:04Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-17T05:59:19Z",
           "type": "feat",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -46,7 +73,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T11:51:23Z",
+          "mergedAt": "2026-12-17T05:44:10Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -55,7 +82,34 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T11:32:41Z",
+          "mergedAt": "2026-12-17T05:14:32Z",
+          "type": "perf",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-17T05:14:17Z",
+          "type": "perf",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-17T05:06:37Z",
+          "type": "build",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-17T04:43:28Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -64,7 +118,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T11:32:31Z",
+          "mergedAt": "2026-12-17T04:43:14Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -73,7 +127,70 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T10:55:29Z",
+          "mergedAt": "2026-12-17T04:15:01Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-17T04:14:46Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T20:45:46Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T20:36:36Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T20:07:58Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T19:33:41Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T19:08:37Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T19:08:24Z",
           "type": "feat",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -82,7 +199,16 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T10:38:48Z",
+          "mergedAt": "2026-12-16T18:52:12Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T18:25:52Z",
           "type": "feat",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -91,7 +217,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T10:38:43Z",
+          "mergedAt": "2026-12-16T18:02:36Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -100,7 +226,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T10:07:28Z",
+          "mergedAt": "2026-12-16T18:02:22Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -109,7 +235,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T08:44:16Z",
+          "mergedAt": "2026-12-16T18:02:08Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -118,7 +244,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T08:44:11Z",
+          "mergedAt": "2026-12-16T18:01:53Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -127,7 +253,16 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T08:19:54Z",
+          "mergedAt": "2026-12-16T18:01:09Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T18:00:56Z",
           "type": "feat",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -136,7 +271,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T07:14:50Z",
+          "mergedAt": "2026-12-16T18:00:42Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -145,7 +280,43 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T05:50:24Z",
+          "mergedAt": "2026-12-16T17:09:16Z",
+          "type": "feat",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T17:09:01Z",
+          "type": "perf",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T17:08:08Z",
+          "type": "feat",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T16:20:30Z",
+          "type": "feat",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T15:20:47Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -154,16 +325,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T05:37:49Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-14T04:23:59Z",
+          "mergedAt": "2026-12-16T15:15:03Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -172,7 +334,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T04:18:27Z",
+          "mergedAt": "2026-12-16T14:49:37Z",
           "type": "feat",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -181,7 +343,16 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T03:49:26Z",
+          "mergedAt": "2026-12-16T14:49:26Z",
+          "type": "feat",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2026-12-16T14:24:32Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -190,16 +361,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T03:49:18Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-14T03:48:59Z",
+          "mergedAt": "2026-12-16T14:24:22Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -208,7 +370,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T03:32:27Z",
+          "mergedAt": "2026-12-16T14:24:12Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -217,70 +379,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-14T03:28:46Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-14T03:16:30Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-14T03:00:52Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-14T02:53:05Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-13T16:17:33Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-13T16:17:22Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-13T16:07:45Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-13T16:07:01Z",
+          "mergedAt": "2026-12-16T13:41:37Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -289,106 +388,7 @@
           "number": null,
           "title": null,
           "url": null,
-          "mergedAt": "2026-12-13T16:06:52Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-13T16:06:43Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-13T14:03:37Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-13T13:50:17Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-13T10:45:30Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-13T10:22:23Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-12T14:47:44Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-12T14:38:23Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-12T14:38:18Z",
-          "type": "fix",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-12T13:58:48Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-12T13:36:13Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-12T12:55:54Z",
+          "mergedAt": "2026-12-16T13:35:25Z",
           "type": "fix",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
@@ -399,24 +399,24 @@
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-14T15:59:25.963Z",
+      "fetchedAt": "2026-12-17T07:31:08.753Z",
       "data": {
-        "nodes": 148459,
-        "edges": 1439246,
-        "communities": 164,
+        "nodes": 154167,
+        "edges": 1553609,
+        "communities": 163,
         "godNodes": 20,
-        "builtAt": "2026-12-14T15:41:21.066Z"
+        "builtAt": "2026-12-17T07:29:25.940Z"
       }
     },
     "shipped30d": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-14T15:59:28.581Z",
+      "fetchedAt": "2026-12-17T07:31:11.479Z",
       "data": {
         "merged": 50,
-        "taskLinked": 45,
-        "costUsd": 725.7009946000001
+        "taskLinked": 50,
+        "costUsd": 1005.8017730999999
       }
     }
   }

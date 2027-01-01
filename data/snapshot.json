@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:14:31.203Z",
+  "generatedAt": "2027-01-01T08:41:16.406Z",
   "ok": true,
   "failedSources": [],
   "sources": {
@@ -7,32 +7,41 @@
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-31T08:14:24.542Z",
+      "fetchedAt": "2027-01-01T08:41:09.487Z",
       "data": {
-        "total": 10011,
-        "activeDays": 312,
-        "daysInWindow": 374
+        "total": 10013,
+        "activeDays": 313,
+        "daysInWindow": 375
       }
     },
     "authored": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-31T08:14:27.101Z",
+      "fetchedAt": "2027-01-01T08:41:12.085Z",
       "data": {
         "name": "Nischay B K",
         "joined": "2024-03-20T07:19:22Z",
-        "prsAllTime": 3462,
-        "prsMerged": 3304,
-        "prsThisYear": 3462
+        "prsAllTime": 3463,
+        "prsMerged": 3305,
+        "prsThisYear": 3463
       }
     },
     "ships": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-31T08:14:27.620Z",
+      "fetchedAt": "2027-01-01T08:41:12.531Z",
       "data": [
+        {
+          "number": null,
+          "title": null,
+          "url": null,
+          "mergedAt": "2027-01-01T06:44:33Z",
+          "type": "fix",
+          "task": null,
+          "repo": "nbkdoesntknowcoding/project-x"
+        },
         {
           "number": null,
           "title": null,
@@ -383,15 +392,6 @@
           "type": "feat",
           "task": null,
           "repo": "nbkdoesntknowcoding/project-x"
-        },
-        {
-          "number": null,
-          "title": null,
-          "url": null,
-          "mergedAt": "2026-12-29T05:57:12Z",
-          "type": "feat",
-          "task": null,
-          "repo": "nbkdoesntknowcoding/project-x"
         }
       ]
     },
@@ -399,24 +399,24 @@
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-31T08:14:28.169Z",
+      "fetchedAt": "2027-01-01T08:41:13.056Z",
       "data": {
-        "nodes": 175591,
-        "edges": 1901348,
+        "nodes": 175855,
+        "edges": 1905099,
         "communities": 198,
         "godNodes": 20,
-        "builtAt": "2026-12-31T08:10:17.437Z"
+        "builtAt": "2027-01-01T05:49:19.290Z"
       }
     },
     "shipped30d": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2026-12-31T08:14:30.768Z",
+      "fetchedAt": "2027-01-01T08:41:15.992Z",
       "data": {
         "merged": 50,
         "taskLinked": 49,
-        "costUsd": 682.8141105
+        "costUsd": 683.7848425
       }
     }
   }

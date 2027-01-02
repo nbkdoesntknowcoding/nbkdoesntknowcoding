@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:41:16.406Z",
+  "generatedAt": "2027-01-02T08:01:27.064Z",
   "ok": true,
   "failedSources": [],
   "sources": {
@@ -7,18 +7,18 @@
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2027-01-01T08:41:09.487Z",
+      "fetchedAt": "2027-01-02T08:01:19.778Z",
       "data": {
-        "total": 10013,
-        "activeDays": 313,
-        "daysInWindow": 375
+        "total": 10061,
+        "activeDays": 314,
+        "daysInWindow": 376
       }
     },
     "authored": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2027-01-01T08:41:12.085Z",
+      "fetchedAt": "2027-01-02T08:01:22.496Z",
       "data": {
         "name": "Nischay B K",
         "joined": "2024-03-20T07:19:22Z",
@@ -31,7 +31,7 @@
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2027-01-01T08:41:12.531Z",
+      "fetchedAt": "2027-01-02T08:01:22.854Z",
       "data": [
         {
           "number": null,
@@ -399,24 +399,24 @@
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2027-01-01T08:41:13.056Z",
+      "fetchedAt": "2027-01-02T08:01:23.327Z",
       "data": {
-        "nodes": 175855,
-        "edges": 1905099,
-        "communities": 198,
+        "nodes": 176261,
+        "edges": 1925252,
+        "communities": 200,
         "godNodes": 20,
-        "builtAt": "2027-01-01T05:49:19.290Z"
+        "builtAt": "2027-01-02T07:31:41.970Z"
       }
     },
     "shipped30d": {
       "ok": true,
       "stale": false,
       "reason": null,
-      "fetchedAt": "2027-01-01T08:41:15.992Z",
+      "fetchedAt": "2027-01-02T08:01:26.468Z",
       "data": {
         "merged": 50,
         "taskLinked": 49,
-        "costUsd": 683.7848425
+        "costUsd": 683.9363505
       }
     }
   }
